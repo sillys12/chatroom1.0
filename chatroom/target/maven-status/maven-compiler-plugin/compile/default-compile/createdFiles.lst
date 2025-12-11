@@ -1,0 +1,7 @@
+org\example\chatroom\LoginServlet.class
+org\example\chatroom\ChatMessage.class
+org\example\chatroom\ChatMessage$MessageType.class
+org\example\chatroom\filter.class
+org\example\chatroom\ChatServlet.class
+org\example\chatroom\ChatRoomManager.class
+org\example\chatroom\OnlineUser.class
